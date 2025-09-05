@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 import java.util.Objects;
 
 @Entity
-@Table(name = "User", schema = "public") // Ensure this matches the table name in Liquibase changelog
+@Table(name = "users", schema = "public")
 public class User {
 
     @Id
